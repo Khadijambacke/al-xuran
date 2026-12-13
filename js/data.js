@@ -5,14 +5,14 @@ window.EVENT = {
   name: "Concours National Nafar Al Qur'aan",
   edition: "4ème édition",
   organizer: "Al Badri",
-  venue: "Dakar Arena · Diamniadio",
-  dateLabel: "Dimanche 13 décembre 2026",
+  venue: "Stade Léopold Sédar Senghor · Dakar",
+  dateLabel: "Jeudi 31 décembre 2026",
   // Heure de début – heure de Dakar (GMT)
-  start: "2026-12-13T09:00:00Z",
+  start: "2026-12-31T09:00:00Z",
   capacity: 15000,
   baseReserved: 9240,
   busCapacity: 60,
-  mapsUrl: "https://www.google.com/maps/search/?api=1&query=Dakar+Arena+Diamniadio",
+  mapsUrl: "https://www.google.com/maps/search/?api=1&query=Stade+Leopold+Sedar+Senghor+Dakar",
   // Optionnel : URL d'un webhook (Google Apps Script, Supabase, etc.) pour centraliser les billets
   webhookUrl: "",
 };
@@ -49,7 +49,7 @@ window.CANDIDATES = [
     milestones: [
       "Mémorisation complète du Saint Coran (Hifz)",
       "Sélectionnée parmi les 12 finalistes nationaux 2026",
-      "Représentante de la localité de Sokhna à Dakar Arena"
+      "Représentante de la localité de Sokhna au Stade L. S. Senghor"
     ]
   },
   {
@@ -77,7 +77,7 @@ window.CANDIDATES = [
     milestones: [
       "Formation coranique traditionnelle au Fouta",
       "Qualifié pour la grande finale nationale 2026",
-      "Ambassadeur de la région du Fouta à Diamniadio"
+      "Ambassadeur de la région du Fouta à Dakar"
     ]
   },
   {
@@ -91,7 +91,7 @@ window.CANDIDATES = [
     milestones: [
       "Lauréat des présélections régionales du Sud-Est",
       "Mémorisation intégrale du Saint Coran",
-      "Finaliste officiel à Dakar Arena 2026"
+      "Finaliste officiel au Stade Léopold Sédar Senghor 2026"
     ]
   },
   {
@@ -119,7 +119,7 @@ window.CANDIDATES = [
     milestones: [
       "Plus de 10 ans de pratique et d'encadrement coranique",
       "Finaliste de la région de Dakar",
-      "Sélectionné pour la finale du 13 décembre 2026"
+      "Sélectionné pour la finale du 31 décembre 2026"
     ]
   },
   {
@@ -133,7 +133,7 @@ window.CANDIDATES = [
     milestones: [
       "Benjamin de la sélection 2026 à 24 ans",
       "Issu de l'école coranique du Baol",
-      "Qualifié pour la grande finale à Dakar Arena"
+      "Qualifié pour la grande finale au Stade Léopold Sédar Senghor"
     ]
   },
   {
@@ -175,7 +175,7 @@ window.CANDIDATES = [
     milestones: [
       "Formé dans les grands daaras du Baol",
       "Sélectionné parmi les 12 finalistes nationaux",
-      "Présent à Dakar Arena le 13 décembre 2026"
+      "Présent au Stade Léopold Sédar Senghor le 31 décembre 2026"
     ]
   },
   {
@@ -203,7 +203,7 @@ window.CANDIDATES = [
     milestones: [
       "Récitant et formateur à Tambacounda",
       "Qualifié pour représenter l'Est du Sénégal",
-      "Finaliste national à Dakar Arena 2026"
+      "Finaliste national au Stade Léopold Sédar Senghor 2026"
     ]
   }
 ];
@@ -212,6 +212,6 @@ window.CANDIDATES = [
 window.POSTERS = [
   { id: "candidats", src: "assets/candidats.jpg", title: "Les 12 Candidats · Concours Nafar Al Qur'aan 2026" },
   { id: "prix",      src: "assets/prix.jpg",      title: "Les Prix Gagnants · 15 Millions FCFA à gagner" },
-  { id: "bus",       src: "assets/bus.jpg",       title: "Bus Gratuits Aller-Retour · Dakar Arena 2026" },
+  { id: "bus",       src: "assets/bus.jpg",       title: "Bus Gratuits Aller-Retour · Stade L. S. Senghor 2026" },
   { id: "podium",    src: "assets/podium.jpg",    title: "Podium Officiel · 4ème Édition Al Badri" }
 ];

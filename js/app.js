@@ -106,8 +106,8 @@
       "BEGIN:VEVENT",
       "UID:nafar-2026@dakar-arena",
       "DTSTAMP:20260101T000000Z",
-      "DTSTART:20261213T090000Z",
-      "DTEND:20261213T180000Z",
+      "DTSTART:20261231T090000Z",
+      "DTEND:20261231T180000Z",
       `SUMMARY:${EVENT.name} (${EVENT.edition})`,
       `LOCATION:${EVENT.venue}`,
       `DESCRIPTION:Finale nationale du Concours Nafar Al Qur'aan organisé par ${EVENT.organizer}. Bus gratuits disponibles.`,
@@ -121,7 +121,7 @@
     document.body.appendChild(a);
     a.click();
     a.remove();
-    toast("success", "Événement ajouté à votre agenda", "Dimanche 13 décembre 2026 · Dakar Arena");
+    toast("success", "Événement ajouté à votre agenda", "Jeudi 31 décembre 2026 · Stade Léopold Sédar Senghor");
   }
   $("#addCalBtn")?.addEventListener("click", downloadCalendarEvent);
 
@@ -149,7 +149,7 @@
       },
       3: {
         caption: "3 · Tànnal sa gox ngir am kaar bi dem ak dikk (Bus gratuit).",
-        speech: "Niett : tànnal sa gox nguir am kaar bi dem ak dikk ci Dakar Arena, té fayoo dara.",
+        speech: "Niett : tànnal sa gox nguir am kaar bi dem ak dikk ci Stade Léopold Sédar Senghor, té fayoo dara.",
         audio: "assets/audio/wolof-3.mp3",
       },
       4: {
@@ -345,7 +345,7 @@
     $("#candidateModal").classList.remove("hidden");
 
     $("#shareCandBtn")?.addEventListener("click", () => {
-      const text = `Soutenez ${cand.name} (${cand.region}) en finale du ${EVENT.name} le 13 décembre 2026 à Dakar Arena ! ${location.href.split("#")[0]}#candidats`;
+      const text = `Soutenez ${cand.name} (${cand.region}) en finale du ${EVENT.name} le 31 décembre 2026 au Stade Léopold Sédar Senghor ! ${location.href.split("#")[0]}#candidats`;
       if (navigator.share) navigator.share({ title: cand.name, text }).catch(() => {});
       else {
         navigator.clipboard?.writeText(text);
@@ -372,7 +372,7 @@
      BUS (TABLEAU)
      ========================================================= */
   function busWaUrl(b, code = "") {
-    const msg = `Salam aleykoum ${b.contact}, je souhaite réserver / confirmer ma place dans le bus gratuit depuis ${b.locality} (départ ${b.departure} – ${b.meetingPoint}) pour le Concours Nafar Al Qur'aan à Dakar Arena.${code ? ` Mon code billet : ${code}` : ""}`;
+    const msg = `Salam aleykoum ${b.contact}, je souhaite réserver / confirmer ma place dans le bus gratuit depuis ${b.locality} (départ ${b.departure} – ${b.meetingPoint}) pour le Concours Nafar Al Qur'aan au Stade Léopold Sédar Senghor.${code ? ` Mon code billet : ${code}` : ""}`;
     return `https://wa.me/221${b.phone}?text=${encodeURIComponent(msg)}`;
   }
 
@@ -435,7 +435,7 @@
     const p = POSTERS[idx];
     if (!p) return;
     const url = location.href.split("#")[0] + "#affiches";
-    const text = `${p.title} – Dimanche 13 décembre 2026 à Dakar Arena. Réservez votre place :`;
+    const text = `${p.title} – Jeudi 31 décembre 2026 au Stade Léopold Sédar Senghor. Réservez votre place :`;
 
     if (action === "dl") {
       const a = document.createElement("a");
@@ -748,7 +748,7 @@
     box.classList.remove("hidden");
     box.innerHTML = `
       <span class="bus-selected__icon">${ico("bus")}</span>
-      <div><small>Ligne ${b.id} · Départ ${esc(b.departure)}</small><b>${esc(b.locality)} → Dakar Arena</b><small>${esc(b.meetingPoint)} · Resp. : ${esc(b.contact)} (${formatPhone(b.phone)})</small></div>
+      <div><small>Ligne ${b.id} · Départ ${esc(b.departure)}</small><b>${esc(b.locality)} → Stade L. S. Senghor</b><small>${esc(b.meetingPoint)} · Resp. : ${esc(b.contact)} (${formatPhone(b.phone)})</small></div>
       <div class="bus-selected__btns">
         <a class="btn btn--gold btn--sm" href="tel:+221${b.phone}">${ico("phone")} Appeler</a>
         <a class="btn btn--whatsapp btn--sm" href="${busWaUrl(b)}" target="_blank" rel="noopener">${ico("whatsapp")} WhatsApp</a>
@@ -1083,7 +1083,7 @@
     ctx.fillStyle = "#f2b705"; ctx.fill();
     ctx.fillStyle = "#043a1f";
     ctx.font = F(800, 22);
-    ctx.fillText("DIMANCHE 13 DÉCEMBRE 2026 · DÉBUT 09H00", W / 2, 488);
+    ctx.fillText("JEUDI 31 DÉCEMBRE 2026 · DÉBUT 09H00", W / 2, 488);
 
     // Cartes infos empilées proprement (format vertical)
     const box = (x, y, w, h, label, value, sub, sub2) => {
@@ -1100,7 +1100,7 @@
       ctx.textAlign = "center";
     };
 
-    box(42, 532, W - 84, 128, "LIEU & ACCÈS", "Dakar Arena · Diamniadio", "Entrée gratuite · Ouverture des portes à 08h30");
+    box(42, 532, W - 84, 128, "LIEU & ACCÈS", "Stade Léopold Sédar Senghor", "Dakar · Entrée gratuite · Portes 08h30");
     box(42, 678, W - 84, 144, "PROGRAMME DE LA JOURNÉE", "09h00 – 18h00", "09h00 Accueil · 10h00 Récitations", "15h30 Grande Finale · 17h00 Remise des prix");
 
     // Bas de carte : Transport à gauche + Petit QR Code dans le coin droit
@@ -1109,11 +1109,11 @@
     const trW = W - 84 - qrBoxW - 18;
 
     if (t.transport === "bus" && bus && opts.bus) {
-      box(42, row3Y, trW, trH, `BUS GRATUIT · LIGNE ${bus.id} · ${bus.departure}`, `${bus.locality} → Dakar Arena`, bus.meetingPoint, `Resp. : ${bus.contact} · ${formatPhone(bus.phone)}`);
+      box(42, row3Y, trW, trH, `BUS GRATUIT · LIGNE ${bus.id} · ${bus.departure}`, `${bus.locality} → Stade L. S. Senghor`, bus.meetingPoint, `Resp. : ${bus.contact} · ${formatPhone(bus.phone)}`);
     } else if (t.transport === "bus" && bus) {
-      box(42, row3Y, trW, trH, "TRANSPORT", "Bus gratuit", "Aller-retour vers Dakar Arena");
+      box(42, row3Y, trW, trH, "TRANSPORT", "Bus gratuit", "Aller-retour · Stade L. S. Senghor");
     } else {
-      box(42, row3Y, trW, trH, "TRANSPORT", "Par mes propres moyens", "Autoroute (sortie Diamniadio)", "TER · Gare de Diamniadio");
+      box(42, row3Y, trW, trH, "TRANSPORT", "Par mes propres moyens", "Stade Léopold Sédar Senghor", "Route de l'Aéroport · Dakar");
     }
 
     // Petit QR Code dans le coin inférieur droit
@@ -1150,7 +1150,7 @@
     // Pied de carte discret
     ctx.fillStyle = "rgba(255,255,255,.55)";
     ctx.font = F(500, 15);
-    ctx.fillText("Présentez cette carte à l'entrée de Dakar Arena · Bonne chance !", W / 2, H - 56);
+    ctx.fillText("Présentez cette carte au Stade Léopold Sédar Senghor · Bonne chance !", W / 2, H - 56);
 
     return c.toDataURL("image/png");
   }
@@ -1457,7 +1457,7 @@
       my_ticket: "Mon billet", reserve_short: "Réserver",
       hero_pill: "4ème édition · Organisé par Al Badri", hero_nat: "Concours National",
       hero_lead: "Venez vivre une journée de récitation, de foi et de partage. Réservez votre billet en <b>moins d'une minute</b> et profitez des <b>bus gratuits</b> depuis votre localité.",
-      lbl_date: "Date", val_date: "Dimanche 13 décembre 2026", lbl_place: "Lieu",
+      lbl_date: "Date", val_date: "Jeudi 31 décembre 2026", lbl_place: "Lieu",
       cd_days: "Jours", cd_hours: "Heures", cd_min: "Min", cd_sec: "Sec",
       cap_label: "Places réservées",
       hero_cta: "Réserver mon billet", hero_bus: "Voir les bus gratuits",
@@ -1479,9 +1479,9 @@
       g3d_eyebrow: "Guide visuel & audio", g3d_title: "Votre billet en 4 gestes simples", g3d_sub: "Touchez une étape ou écoutez l'explication en <b>Wolof</b> pour voir votre billet se construire en 3D.",
       prizes_eyebrow: "Récompenses", prizes_title: "Les prix gagnants", prizes_sub: "Plus de 15 millions de FCFA de récompenses pour honorer les meilleurs récitants.",
       cand_eyebrow: "Finale 2026", cand_title: "Les 12 candidats", cand_sub: "Cliquez sur un candidat pour découvrir sa localité, son parcours et son historique.",
-      bus_eyebrow: "Transport gratuit", bus_title: "Bus aller-retour gratuits", bus_sub: "15 lignes vers le Stade Dakar Arena de Diamniadio. Contactez le responsable de votre localité ou réservez directement votre place.",
+      bus_eyebrow: "Transport gratuit", bus_title: "Bus aller-retour gratuits", bus_sub: "15 lignes vers le Stade Léopold Sédar Senghor (Dakar). Contactez le responsable de votre localité ou réservez directement votre place.",
       post_eyebrow: "Galerie & Partage", post_title: "Les affiches officielles", post_sub: "Téléchargez ou partagez directement les affiches officielles sur vos réseaux sociaux.",
-      cta_title: "Ne manquez pas ce grand rendez-vous du Saint Coran", cta_sub: "13 décembre 2026 · Dakar Arena, Diamniadio", cta_btn: "Je réserve maintenant",
+      cta_title: "Ne manquez pas ce grand rendez-vous du Saint Coran", cta_sub: "31 décembre 2026 · Stade Léopold Sédar Senghor, Dakar", cta_btn: "Je réserve maintenant",
       footer_ed: "4ème édition · Organisé par Al Badri", footer_wish: "Bonne chance à tous ! Bon voyage en bus !", footer_admin: "Espace Organisateur",
       bus_search: "Rechercher votre localité (ex : Thiès, Yoff…)"
     },
@@ -1490,7 +1490,7 @@
       my_ticket: "Sama biye", reserve_short: "Bindu",
       hero_pill: "4eelu yoon · Al Badri moo ko tëgg", hero_nat: "Jongante bu Réew mi",
       hero_lead: "Ñëwleen bokk ci bés bu mag bi ci Alxuraan. Binduleen seen biye ci <b>lu gëna gatt</b> te jot ci <b>kaar yi dem ak dikk te fayoo dara</b>.",
-      lbl_date: "Bés bi", val_date: "Dibéer 13 desambar 2026", lbl_place: "Barab bi",
+      lbl_date: "Bés bi", val_date: "Alxamis 31 desambar 2026", lbl_place: "Barab bi",
       cd_days: "Fan", cd_hours: "Waxtu", cd_min: "Simili", cd_sec: "Saa",
       cap_label: "Palaas yi ñu jël",
       hero_cta: "Bindu sama biye", hero_bus: "Gis kaar yi teey",
@@ -1512,9 +1512,9 @@
       g3d_eyebrow: "Wone ak dégg", g3d_title: "Sa biye ci 4 jëf yu yomb", g3d_sub: "Bësal ci benn jëf walla déglul ci <b>Wolof</b> ngir gis sa biye bi.",
       prizes_eyebrow: "Neexal yi", prizes_title: "Li ñuy joxe", prizes_sub: "Lu ëpp 15 milioŋ FCFA ngir gërëm jàngkat yu gën yi.",
       cand_eyebrow: "Bés bu mujj 2026", cand_title: "12 Jàngkat yi", cand_sub: "Bësal ci kenn ku nekk ngir xam dëkkam ak jaar-jaaram.",
-      bus_eyebrow: "Kaar yi teey", bus_title: "Kaar yi dem ak dikk te fayoo dara", bus_sub: "15 yoon ngir dem Dakar Arena Diamniadio. Woo sa kilifa walla nga bindu.",
+      bus_eyebrow: "Kaar yi teey", bus_title: "Kaar yi dem ak dikk te fayoo dara", bus_sub: "15 yoon ngir dem Stade Léopold Sédar Senghor (Ndakaaru). Woo sa kilifa walla nga bindu.",
       post_eyebrow: "Nataal & Séddoo", post_title: "Nataal yi ofisiel", post_sub: "Téléchargél walla séddoo nataal yi ci WhatsApp ak sa xaritu.",
-      cta_title: "Bul rëcc bés bu mag bi ci Alxuraan", cta_sub: "13 desambar 2026 · Dakar Arena, Diamniadio", cta_btn: "Bindu léegi",
+      cta_title: "Bul rëcc bés bu mag bi ci Alxuraan", cta_sub: "31 desambar 2026 · Stade Léopold Sédar Senghor, Ndakaaru", cta_btn: "Bindu léegi",
       footer_ed: "4eelu yoon · Al Badri moo ko tëgg", footer_wish: "Jàmm ak xéewal ci yoon wi !", footer_admin: "Kër kilifa yi",
       bus_search: "Seet sa gox (misaal : Thiès, Yoff…)"
     }

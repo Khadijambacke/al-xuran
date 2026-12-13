@@ -1,4 +1,4 @@
-const CACHE = "nafar26-v12";
+const CACHE = "nafar26-v13";
 const ASSETS = [
   "./",
   "./index.html",

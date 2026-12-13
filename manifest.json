@@ -1,7 +1,7 @@
 {
   "name": "Concours Nafar Al Qur'aan 2026 – Billetterie",
   "short_name": "Nafar 2026",
-  "description": "Billetterie officielle du Concours National Nafar Al Qur'aan à Dakar Arena – Bus gratuits et billet hors-ligne.",
+  "description": "Billetterie officielle du Concours National Nafar Al Qur'aan au Stade Léopold Sédar Senghor – Bus gratuits et billet hors-ligne.",
   "start_url": "./index.html",
   "display": "standalone",
   "background_color": "#043a1f",
