@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Espace Organisateur – Concours Nafar Al Qur'aan 2026</title>
+  <meta name="theme-color" content="#043a1f" />
+  <link rel="manifest" href="manifest.json" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/admin.css" />
+</head>
+<body>
+  <!-- Icônes SVG -->
+  <svg xmlns="http://www.w3.org/2000/svg" style="display:none" aria-hidden="true">
+    <symbol id="a-dash" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="9" rx="1"/><rect x="14" y="3" width="7" height="5" rx="1"/><rect x="14" y="12" width="7" height="9" rx="1"/><rect x="3" y="16" width="7" height="5" rx="1"/></symbol>
+    <symbol id="a-qr" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><path d="M14 14h3v3h-3z"/><path d="M17 17h4v4h-4z"/></symbol>
+    <symbol id="a-users" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></symbol>
+    <symbol id="a-bus" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 6v6"/><path d="M15 6v6"/><path d="M2 12h19.6"/><path d="M18 18h3s.5-1.7.8-2.8c.1-.4.2-.8.2-1.2 0-.4-.1-.8-.2-1.2l-1.4-5C20.1 6.8 19.1 6 18 6H4a2 2 0 0 0-2 2v10h3"/><circle cx="7" cy="18" r="2"/><path d="M9 18h5"/><circle cx="16" cy="18" r="2"/></symbol>
+    <symbol id="a-msg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></symbol>
+    <symbol id="a-dl" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></symbol>
+    <symbol id="a-menu" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></symbol>
+    <symbol id="a-back" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="19" y1="12" x2="5" y2="12"/><polyline points="12 19 5 12 12 5"/></symbol>
+  </svg>
+
+  <div class="layout">
+    <!-- SIDEBAR -->
+    <aside class="sidebar" id="sidebar" aria-label="Navigation organisateur">
+      <div class="sidebar__brand">
+        <span class="sidebar__logo">N</span>
+        <div>
+          <b>Nafar 2026</b>
+          <small>Espace Organisateur</small>
+        </div>
+        <button type="button" class="sidebar__close" id="sidebarClose" aria-label="Fermer le menu">✕</button>
+      </div>
+
+      <div class="sidebar__section">Gestion</div>
+      <nav class="sidebar__nav" role="tablist" aria-label="Sections organisateur">
+        <button type="button" class="nav-item tab is-active" data-tab="overview" data-title="Vue d'ensemble" role="tab" aria-selected="true">
+          <svg class="ico"><use href="#a-dash"/></svg>
+          <span>Vue d'ensemble</span>
+        </button>
+        <button type="button" class="nav-item tab" data-tab="scanner" data-title="Scanner QR &amp; Entrée" role="tab" aria-selected="false">
+          <svg class="ico"><use href="#a-qr"/></svg>
+          <span>Scanner QR</span>
+        </button>
+        <button type="button" class="nav-item tab" data-tab="tickets" data-title="Inscrits &amp; Billets" role="tab" aria-selected="false">
+          <svg class="ico"><use href="#a-users"/></svg>
+          <span>Inscrits</span>
+          <span class="badge" id="tabTicketsCount">0</span>
+        </button>
+        <button type="button" class="nav-item tab" data-tab="buses" data-title="Gestion des 15 Bus" role="tab" aria-selected="false">
+          <svg class="ico"><use href="#a-bus"/></svg>
+          <span>Lignes de bus</span>
+          <span class="badge">15</span>
+        </button>
+        <button type="button" class="nav-item tab" data-tab="feedbacks" data-title="Avis &amp; Retours" role="tab" aria-selected="false">
+          <svg class="ico"><use href="#a-msg"/></svg>
+          <span>Avis</span>
+          <span class="badge" id="tabFeedbackCount">0</span>
+        </button>
+      </nav>
+
+      <div class="sidebar__foot">
+        <div class="event-pill">
+          <span class="dot"></span>
+          <div>
+            <b>Dakar Arena</b>
+            <small>Dimanche 13 déc. 2026</small>
+          </div>
+        </div>
+        <a href="index.html" class="sidebar__back">
+          <svg class="ico"><use href="#a-back"/></svg>
+          <span>Retour au site public</span>
+        </a>
+      </div>
+    </aside>
+
+    <div class="sidebar-backdrop hidden" id="sidebarBackdrop"></div>
+
+    <!-- CONTENU PRINCIPAL -->
+    <div class="workspace">
+      <header class="topbar">
+        <div class="topbar__left">
+          <button type="button" class="icon-btn" id="sidebarToggle" aria-label="Ouvrir le menu">
+            <svg class="ico"><use href="#a-menu"/></svg>
+          </button>
+          <div>
+            <h1 class="topbar__title" id="pageTitle">Vue d'ensemble</h1>
+            <small class="topbar__sub">Concours National Nafar Al Qur'aan · 4ème édition</small>
+          </div>
+        </div>
+        <div class="topbar__actions">
+          <a href="index.html#inscription" class="btn btn--light btn--sm">+ Nouveau billet</a>
+          <button type="button" class="btn btn--green btn--sm" id="quickScanBtn">
+            <svg class="ico"><use href="#a-qr"/></svg> Scanner QR
+          </button>
+          <button type="button" class="btn btn--gold btn--sm" id="exportCsvBtn">
+            <svg class="ico"><use href="#a-dl"/></svg> Exporter CSV
+          </button>
+        </div>
+      </header>
+
+      <main class="main">
+        <!-- VUE D'ENSEMBLE -->
+        <section class="pane is-active" data-pane="overview">
+          <div class="kpis">
+            <article class="kpi">
+              <div class="kpi__top"><small>Total réservations</small><span class="kpi__ico"><svg class="ico"><use href="#a-users"/></svg></span></div>
+              <b id="kpiTotal">0</b>
+              <span id="kpiCapacitySub">sur 15 000 places</span>
+            </article>
+            <article class="kpi">
+              <div class="kpi__top"><small>Inscrits locaux</small><span class="kpi__ico"><svg class="ico"><use href="#a-bus"/></svg></span></div>
+              <b id="kpiLocal">0</b>
+              <span id="kpiBusShare">0 en bus gratuit</span>
+            </article>
+            <article class="kpi kpi--green">
+              <div class="kpi__top"><small>Validés à l'entrée</small><span class="kpi__ico"><svg class="ico"><use href="#a-qr"/></svg></span></div>
+              <b id="kpiChecked">0</b>
+              <span id="kpiCheckedPct">0% des inscrits</span>
+            </article>
+            <article class="kpi kpi--gold">
+              <div class="kpi__top"><small>Satisfaction</small><span class="kpi__ico"><svg class="ico"><use href="#a-msg"/></svg></span></div>
+              <b id="kpiRating">—</b>
+              <span id="kpiFeedbackCount">0 avis reçus</span>
+            </article>
+          </div>
+
+          <div class="panel">
+            <div class="panel__head">
+              <h2>Remplissage global – Dakar Arena</h2>
+              <b class="pct-pill" id="globalPct">0%</b>
+            </div>
+            <div class="bar bar--lg"><div class="bar__fill" id="globalBar"></div></div>
+          </div>
+
+          <div class="grid-2">
+            <div class="panel">
+              <div class="panel__head">
+                <h2>Lignes de bus les plus demandées</h2>
+                <button type="button" class="link" data-jump="buses">Voir les 15 lignes →</button>
+              </div>
+              <div id="topBuses" class="stack"></div>
+            </div>
+            <div class="panel">
+              <div class="panel__head">
+                <h2>Dernières réservations</h2>
+                <button type="button" class="link" data-jump="tickets">Tout voir →</button>
+              </div>
+              <div id="recentTickets" class="stack"></div>
+              <div class="demo-bar" id="demoBar">
+                <button type="button" class="link" id="seedDemoBtn">Charger des billets de démonstration</button>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- SCANNER QR & CONTRÔLE D'ENTRÉE -->
+        <section class="pane" data-pane="scanner">
+          <div class="grid-2">
+            <div class="panel">
+              <div class="panel__head">
+                <h2>Scanner un billet (Caméra)</h2>
+                <button type="button" class="btn btn--gold btn--sm" id="toggleCamBtn">Activer la caméra</button>
+              </div>
+              <div class="cam-box" id="camBox">
+                <video id="camVideo" playsinline muted hidden></video>
+                <p id="camPlaceholder">Appuyez sur « Activer la caméra » pour scanner le QR code d'un participant à l'entrée du bus ou du stade.</p>
+              </div>
+              <form class="manual-scan" id="manualScanForm">
+                <label for="manualCode">Ou saisir / coller un code billet :</label>
+                <div class="manual-scan__row">
+                  <input id="manualCode" type="text" placeholder="Ex : NAF26-8K4-M2P" autocomplete="off" />
+                  <button type="submit" class="btn btn--green">Vérifier</button>
+                </div>
+              </form>
+            </div>
+
+            <div class="panel">
+              <div class="panel__head">
+                <h2>Résultat du contrôle</h2>
+              </div>
+              <div id="scanResult" class="scan-result scan-result--idle">
+                <b>En attente d'un scan</b>
+                <p>Le statut du billet (Valide, Déjà scanné ou Inconnu) s'affichera ici instantanément.</p>
+              </div>
+              <h3 class="sub">Historique récent des entrées</h3>
+              <div id="scanLog" class="stack"></div>
+            </div>
+          </div>
+        </section>
+
+        <!-- GESTION DES INSCRITS -->
+        <section class="pane" data-pane="tickets">
+          <div class="panel">
+            <div class="toolbar">
+              <input type="search" id="searchTickets" placeholder="Rechercher par nom, téléphone ou code NAF26…" />
+              <select id="filterBus" aria-label="Filtrer par transport">
+                <option value="">Tous les transports</option>
+                <option value="self">Par propres moyens</option>
+              </select>
+              <select id="filterStatus" aria-label="Filtrer par statut">
+                <option value="">Tous les statuts</option>
+                <option value="checked">Validés à l'entrée</option>
+                <option value="pending">Non encore scannés</option>
+              </select>
+            </div>
+            <div class="table-wrap">
+              <table class="table">
+                <thead>
+                  <tr>
+                    <th>Participant</th>
+                    <th>Téléphone</th>
+                    <th>Code</th>
+                    <th>Transport</th>
+                    <th>Entrée</th>
+                    <th>Actions</th>
+                  </tr>
+                </thead>
+                <tbody id="ticketsTbody"></tbody>
+              </table>
+            </div>
+            <p class="empty hidden" id="ticketsEmpty">Aucun inscrit trouvé.</p>
+          </div>
+        </section>
+
+        <!-- GESTION DES 15 BUS -->
+        <section class="pane" data-pane="buses">
+          <div class="bus-admin-grid" id="busAdminGrid"></div>
+        </section>
+
+        <!-- AVIS & FEEDBACKS -->
+        <section class="pane" data-pane="feedbacks">
+          <div class="panel">
+            <div class="panel__head">
+              <h2>Retours des utilisateurs</h2>
+              <button type="button" class="btn btn--danger btn--sm" id="clearFeedbackBtn">Vider les avis</button>
+            </div>
+            <div id="feedbackList" class="stack"></div>
+          </div>
+        </section>
+      </main>
+    </div>
+  </div>
+
+  <div class="toasts" id="toasts" aria-live="polite"></div>
+  <script src="js/data.js"></script>
+  <script src="js/admin.js"></script>
+</body>
+</html>

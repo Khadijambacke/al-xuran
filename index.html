@@ -1,0 +1,642 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Billetterie – Concours Nafar Al Qur'aan 2026 · Dakar Arena</title>
+  <meta name="description" content="Réservez votre billet pour le Concours National Nafar Al Qur'aan, 4ème édition, le 13 décembre 2026 à Dakar Arena. Bus gratuits selon votre localité." />
+  <meta name="theme-color" content="#064d29" />
+  <link rel="manifest" href="manifest.json" />
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="fr_SN" />
+  <meta property="og:title" content="Billetterie – Concours Nafar Al Qur'aan 2026 · Dakar Arena" />
+  <meta property="og:description" content="Réservez votre billet gratuit en moins d'une minute et profitez des 15 lignes de bus gratuites vers Dakar Arena le 13 décembre 2026." />
+  <meta property="og:image" content="assets/podium.jpg" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Amiri:wght@700&family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css?v=12" />
+</head>
+<body>
+  <!-- Sprite SVG personnalisé (remplace les émojis génériques) -->
+  <svg xmlns="http://www.w3.org/2000/svg" style="display:none" aria-hidden="true">
+    <symbol id="i-ticket" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M2 9a3 3 0 0 1 0 6v2a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2v-2a3 3 0 0 1 0-6V7a2 2 0 0 0-2-2H4a2 2 0 0 0-2 2Z"/><path d="M13 5v2"/><path d="M13 17v2"/><path d="M13 11v2"/>
+    </symbol>
+    <symbol id="i-calendar" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+      <rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/>
+    </symbol>
+    <symbol id="i-pin" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/>
+    </symbol>
+    <symbol id="i-phone" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/>
+    </symbol>
+    <symbol id="i-bus" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M8 6v6"/><path d="M15 6v6"/><path d="M2 12h19.6"/><path d="M18 18h3s.5-1.7.8-2.8c.1-.4.2-.8.2-1.2 0-.4-.1-.8-.2-1.2l-1.4-5C20.1 6.8 19.1 6 18 6H4a2 2 0 0 0-2 2v10h3"/><circle cx="7" cy="18" r="2"/><path d="M9 18h5"/><circle cx="16" cy="18" r="2"/>
+    </symbol>
+    <symbol id="i-user" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/>
+    </symbol>
+    <symbol id="i-camera" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M14.5 4h-5L7 7H4a2 2 0 0 0-2 2v9a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V9a2 2 0 0 0-2-2h-3l-2.5-3z"/><circle cx="12" cy="13" r="3"/>
+    </symbol>
+    <symbol id="i-car" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M19 17h2c.6 0 1-.4 1-1v-3c0-.9-.7-1.7-1.5-1.9C18.7 10.6 16 10 16 10s-1.3-1.4-2.2-2.3c-.5-.4-1.1-.7-1.8-.7H5c-.6 0-1.1.4-1.4.9l-1.4 2.9A3.7 3.7 0 0 0 2 12v4c0 .6.4 1 1 1h2"/><circle cx="7" cy="17" r="2"/><path d="M9 17h6"/><circle cx="17" cy="17" r="2"/>
+    </symbol>
+    <symbol id="i-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+      <polyline points="20 6 9 17 4 12"/>
+    </symbol>
+    <symbol id="i-download" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/>
+    </symbol>
+    <symbol id="i-share" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+      <circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><line x1="8.59" y1="13.51" x2="15.42" y2="17.49"/><line x1="15.41" y1="6.51" x2="8.59" y2="10.49"/>
+    </symbol>
+    <symbol id="i-volume" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+      <polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"/><path d="M15.54 8.46a5 5 0 0 1 0 7.07"/><path d="M19.07 4.93a10 10 0 0 1 0 14.14"/>
+    </symbol>
+    <symbol id="i-award" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+      <circle cx="12" cy="8" r="6"/><path d="M15.477 12.89 17 22l-5-3-5 3 1.523-9.11"/>
+    </symbol>
+    <symbol id="i-qr" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+      <rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><path d="M14 14h3v3h-3z"/><path d="M17 17h4v4h-4z"/><path d="M14 20h1"/><path d="M20 14h1"/>
+    </symbol>
+    <symbol id="i-upload" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="17 8 12 3 7 8"/><line x1="12" y1="3" x2="12" y2="15"/>
+    </symbol>
+    <symbol id="i-trash" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+      <polyline points="3 6 5 6 21 6"/><path d="M19 6v14a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2V6m3 0V4a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2"/>
+    </symbol>
+    <symbol id="i-refresh" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M3 12a9 9 0 0 1 9-9 9.75 9.75 0 0 1 6.74 2.74L21 8"/><path d="M21 3v5h-5"/><path d="M21 12a9 9 0 0 1-9 9 9.75 9.75 0 0 1-6.74-2.74L3 16"/><path d="M3 21v-5h5"/>
+    </symbol>
+    <symbol id="i-whatsapp" viewBox="0 0 24 24" fill="currentColor">
+      <path d="M12.04 2a9.9 9.9 0 0 0-8.44 15.1L2 22l5.05-1.56A9.9 9.9 0 1 0 12.04 2Zm5.78 14.07c-.24.68-1.4 1.3-1.94 1.38-.52.08-1.18.11-1.9-.12-.44-.14-1-.33-1.72-.64-3.02-1.3-5-4.35-5.15-4.55-.15-.2-1.23-1.64-1.23-3.13 0-1.49.78-2.22 1.06-2.52.28-.3.61-.38.81-.38h.58c.19 0 .44-.07.69.52.25.6.86 2.09.94 2.24.08.15.13.33.02.53-.1.2-.15.33-.3.51-.15.18-.32.4-.45.54-.15.15-.31.31-.13.61.18.3.79 1.31 1.7 2.12 1.17 1.04 2.15 1.37 2.45 1.52.3.15.48.13.66-.08.18-.2.76-.88.96-1.18.2-.3.4-.25.67-.15.27.1 1.73.82 2.03.97.3.15.5.22.57.35.08.13.08.74-.16 1.42Z"/>
+    </symbol>
+    <symbol id="i-facebook" viewBox="0 0 24 24" fill="currentColor">
+      <path d="M14 13.5h2.5l1-4H14v-2c0-1.03 0-2 2-2h1.5V2.14c-.326-.043-1.557-.14-2.857-.14C11.928 2 10 3.657 10 6.7v2.8H7v4h3V22h4v-8.5Z"/>
+    </symbol>
+    <symbol id="i-x" viewBox="0 0 24 24" fill="currentColor">
+      <path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/>
+    </symbol>
+    <symbol id="i-copy" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+      <rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/>
+    </symbol>
+    <symbol id="i-telegram" viewBox="0 0 24 24" fill="currentColor">
+      <path d="M21.94 3.46a1.5 1.5 0 0 0-1.56-.24L2.6 10.6a1.4 1.4 0 0 0 .08 2.63l4.38 1.46 1.72 5.48a1.2 1.2 0 0 0 2.02.45l2.53-2.53 4.62 3.4a1.5 1.5 0 0 0 2.36-.89l2.9-15.63a1.5 1.5 0 0 0-.27-1.51ZM9.45 14.37l8.2-5.44-6.4 6.72-.25 3.1-1.55-4.38Z"/>
+    </symbol>
+    <symbol id="i-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M7 17 17 7"/><path d="M7 7h10v10"/>
+    </symbol>
+  </svg>
+
+  <!-- Barre de progression de défilement -->
+  <div class="scroll-progress" id="scrollProgress"></div>
+
+  <!-- ======= EN-TÊTE ======= -->
+  <header class="header" id="header">
+    <div class="container header__inner">
+      <a href="#accueil" class="brand" aria-label="Accueil">
+        <svg class="brand__logo" viewBox="0 0 64 64" aria-hidden="true">
+          <path d="M32 4c-9 7-16 13-16 22v6h32v-6c0-9-7-15-16-22z" fill="#f2b705"/>
+          <path d="M8 40c8-2 16 0 24 6 8-6 16-8 24-6v14c-8-2-16 0-24 6-8-6-16-8-24-6z" fill="#fff"/>
+          <path d="M32 46v14" stroke="#064d29" stroke-width="2"/>
+        </svg>
+        <span class="brand__text">Nafar <b>Al Qur'aan</b></span>
+      </a>
+      <nav class="nav" id="nav">
+        <a href="#evenement" data-i18n="nav_event">L'événement</a>
+        <a href="#prix" data-i18n="nav_prizes">Les prix</a>
+        <a href="#candidats" data-i18n="nav_candidates">Candidats</a>
+        <a href="#bus" data-i18n="nav_bus">Bus gratuits</a>
+        <a href="#affiches" data-i18n="nav_posters">Affiches</a>
+      </nav>
+      <div class="header__actions">
+        <div class="lang-switch" id="langSwitch" role="group" aria-label="Langue">
+          <button type="button" data-lang="fr" class="is-active">FR</button>
+          <button type="button" data-lang="wo">WO</button>
+        </div>
+        <button class="btn btn--ghost btn--sm hidden" id="myTicketBtn" type="button">
+          <svg class="ico"><use href="#i-ticket"/></svg><span data-i18n="my_ticket">Mon billet</span>
+        </button>
+        <a href="#inscription" class="btn btn--gold btn--sm" data-i18n="reserve_short">Réserver</a>
+        <button class="burger" id="burger" aria-label="Menu" type="button"><span></span><span></span><span></span></button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- ======= HERO ======= -->
+    <section class="hero" id="accueil">
+      <div class="hero__pattern" aria-hidden="true"></div>
+      <div class="container hero__inner">
+        <div class="hero__content reveal">
+          <span class="pill" data-i18n="hero_pill">4ème édition · Organisé par Al Badri</span>
+          <h1 class="hero__title">
+            <span data-i18n="hero_nat">Concours National</span><br />
+            <span class="gold">Nafar</span> <span class="arabic">القرآن</span>
+          </h1>
+          <p class="hero__lead" data-i18n="hero_lead">Venez vivre une journée de récitation, de foi et de partage. Réservez votre billet en <b>moins d'une minute</b> et profitez des <b>bus gratuits</b> depuis votre localité.</p>
+
+          <!-- Cartes Date & Lieu -->
+          <div class="hero__meta">
+            <button type="button" class="meta meta--interactive" id="addCalBtn" title="Ajouter à l'agenda">
+              <span class="meta__icon"><svg class="ico"><use href="#i-calendar"/></svg></span>
+              <div>
+                <small data-i18n="lbl_date">Date</small>
+                <b data-i18n="val_date">Dimanche 13 décembre 2026</b>
+              </div>
+            </button>
+            <a class="meta meta--interactive" href="https://www.google.com/maps/search/?api=1&query=Dakar+Arena+Diamniadio" target="_blank" rel="noopener" title="Voir sur Google Maps">
+              <span class="meta__icon"><svg class="ico"><use href="#i-pin"/></svg></span>
+              <div>
+                <small data-i18n="lbl_place">Lieu</small>
+                <b>Dakar Arena · Diamniadio</b>
+              </div>
+            </a>
+          </div>
+
+          <div class="countdown" id="countdown" aria-live="polite">
+            <div class="countdown__box"><b id="cdDays">00</b><small data-i18n="cd_days">Jours</small></div>
+            <div class="countdown__box"><b id="cdHours">00</b><small data-i18n="cd_hours">Heures</small></div>
+            <div class="countdown__box"><b id="cdMin">00</b><small data-i18n="cd_min">Min</small></div>
+            <div class="countdown__box"><b id="cdSec">00</b><small data-i18n="cd_sec">Sec</small></div>
+          </div>
+
+          <div class="hero__cta">
+            <a href="#inscription" class="btn btn--gold btn--lg"><svg class="ico"><use href="#i-ticket"/></svg> <span data-i18n="hero_cta">Réserver mon billet</span></a>
+            <a href="#bus" class="btn btn--outline btn--lg"><svg class="ico"><use href="#i-bus"/></svg> <span data-i18n="hero_bus">Voir les bus gratuits</span></a>
+          </div>
+
+          <div class="hero__capacity">
+            <div class="hero__capacity-head"><span data-i18n="cap_label">Places réservées</span><b id="globalCount">0</b></div>
+            <div class="progress"><div class="progress__bar" id="globalBar"></div></div>
+            <small id="globalHint">Chargement…</small>
+          </div>
+        </div>
+
+        <div class="hero__visual reveal">
+          <div class="hero__poster" id="heroPoster3d">
+            <img src="assets/podium.jpg" alt="Remise des prix du Concours Nafar Al Qur'aan" />
+            <div class="hero__badge"><b>15 M</b><small>FCFA de prix</small></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======= CHIFFRES CLÉS RÉACTIFS ======= -->
+    <section class="stats" id="evenement">
+      <div class="container stats__grid">
+        <a href="#candidats" class="stat stat--interactive reveal">
+          <span class="stat__ico"><svg class="ico"><use href="#i-user"/></svg></span>
+          <b data-count="12">0</b>
+          <span data-i18n="st_cand">Candidats en finale</span>
+          <small class="stat__cta" data-i18n="st_cand_cta">Voir les profils →</small>
+        </a>
+        <a href="#bus" class="stat stat--interactive reveal">
+          <span class="stat__ico"><svg class="ico"><use href="#i-bus"/></svg></span>
+          <b data-count="15">0</b>
+          <span data-i18n="st_bus">Lignes de bus gratuites</span>
+          <small class="stat__cta" data-i18n="st_bus_cta">Choisir ma ligne →</small>
+        </a>
+        <a href="#prix" class="stat stat--interactive reveal">
+          <span class="stat__ico"><svg class="ico"><use href="#i-award"/></svg></span>
+          <b data-count="7000000" data-suffix=" F">0</b>
+          <span data-i18n="st_prize">Pour le 1er prix</span>
+          <small class="stat__cta" data-i18n="st_prize_cta">Voir le podium →</small>
+        </a>
+        <a href="#affiches" class="stat stat--interactive reveal">
+          <span class="stat__ico"><svg class="ico"><use href="#i-ticket"/></svg></span>
+          <b data-count="4" data-suffix="ème">0</b>
+          <span data-i18n="st_ed">Édition Al Badri</span>
+          <small class="stat__cta" data-i18n="st_ed_cta">Voir les affiches →</small>
+        </a>
+      </div>
+    </section>
+
+    <!-- ======= INSCRIPTION (WIZARD) ======= -->
+    <section class="section section--green" id="inscription">
+      <div class="container">
+        <div class="section__head section__head--light reveal">
+          <span class="eyebrow" data-i18n="wiz_eyebrow">Billetterie</span>
+          <h2 data-i18n="wiz_title">Réservez votre place</h2>
+          <p data-i18n="wiz_sub">Remplissez le formulaire ci-dessous. Vos réponses sont vérifiées en direct.</p>
+        </div>
+
+        <div class="wizard" id="wizard">
+          <!-- Progression -->
+          <div class="wizard__progress">
+            <div class="wizard__progress-head">
+              <span id="stepLabel">Étape 1 sur 4 · Vos informations</span>
+              <b id="stepPercent">0%</b>
+            </div>
+            <div class="progress progress--lg"><div class="progress__bar" id="wizardBar"></div></div>
+            <ol class="stepper" id="stepper">
+              <li class="is-active" data-step="1"><span>1</span><small data-i18n="step_1">Infos</small></li>
+              <li data-step="2"><span>2</span><small data-i18n="step_2">Photo</small></li>
+              <li data-step="3"><span>3</span><small data-i18n="step_3">Transport</small></li>
+              <li data-step="4"><span>4</span><small data-i18n="step_4">Billet</small></li>
+            </ol>
+          </div>
+
+          <form id="ticketForm" novalidate autocomplete="on">
+            <!-- ÉTAPE 1 -->
+            <fieldset class="panel is-active" data-panel="1">
+              <legend class="panel__title"><svg class="ico ico--title"><use href="#i-user"/></svg> <span data-i18n="p1_title">Qui êtes-vous ?</span></legend>
+              <div class="grid-2">
+                <div class="field" data-field="prenom">
+                  <label for="prenom"><span data-i18n="lbl_prenom">Prénom</span> <em>*</em></label>
+                  <div class="field__control">
+                    <input id="prenom" name="prenom" type="text" placeholder="Ex : Fatou" autocomplete="given-name" maxlength="40" required />
+                    <span class="field__status" aria-hidden="true"></span>
+                  </div>
+                  <small class="field__msg">Votre prénom tel qu'il apparaîtra sur le billet.</small>
+                </div>
+                <div class="field" data-field="nom">
+                  <label for="nom"><span data-i18n="lbl_nom">Nom</span> <em>*</em></label>
+                  <div class="field__control">
+                    <input id="nom" name="nom" type="text" placeholder="Ex : Diop" autocomplete="family-name" maxlength="40" required />
+                    <span class="field__status" aria-hidden="true"></span>
+                  </div>
+                  <small class="field__msg">Votre nom de famille.</small>
+                </div>
+              </div>
+              <div class="field" data-field="telephone">
+                <label for="telephone"><span data-i18n="lbl_phone">Numéro de téléphone</span> <em>*</em></label>
+                <div class="field__control field__control--phone">
+                  <span class="prefix">SN +221</span>
+                  <input id="telephone" name="telephone" type="tel" inputmode="numeric" placeholder="77 123 45 67" autocomplete="tel-national" maxlength="12" required />
+                  <span class="field__status" aria-hidden="true"></span>
+                </div>
+                <small class="field__msg">9 chiffres, commençant par 70, 75, 76, 77 ou 78.</small>
+              </div>
+              <div class="completion">
+                <span data-i18n="comp_lbl">Complétion du formulaire</span>
+                <div class="progress progress--sm"><div class="progress__bar" id="fieldsBar"></div></div>
+                <b id="fieldsCount">0/3</b>
+              </div>
+            </fieldset>
+
+            <!-- ÉTAPE 2 -->
+            <fieldset class="panel" data-panel="2">
+              <legend class="panel__title"><svg class="ico ico--title"><use href="#i-camera"/></svg> <span data-i18n="p2_title">Votre photo</span> <span class="tag" data-i18n="opt_tag">Optionnel</span></legend>
+              <p class="panel__hint" data-i18n="p2_hint">Ajoutez une photo pour personnaliser votre billet, ou passez directement à l'étape suivante.</p>
+
+              <div class="dropzone" id="dropzone" tabindex="0" role="button" aria-label="Choisir une photo">
+                <input type="file" id="photoInput" accept="image/*" hidden />
+                <div class="dropzone__empty" id="dropEmpty">
+                  <div class="dropzone__icon"><svg class="ico ico--xl"><use href="#i-upload"/></svg></div>
+                  <b data-i18n="drop_title">Touchez pour choisir une photo</b>
+                  <small data-i18n="drop_sub">ou glissez-la ici · JPG, PNG · 8 Mo max</small>
+                  <div class="dropzone__btns">
+                    <button type="button" class="btn btn--light btn--sm" id="pickGallery"><svg class="ico"><use href="#i-upload"/></svg> <span data-i18n="btn_gallery">Galerie</span></button>
+                    <button type="button" class="btn btn--light btn--sm" id="pickCamera"><svg class="ico"><use href="#i-camera"/></svg> <span data-i18n="btn_selfie">Prendre un selfie</span></button>
+                  </div>
+                </div>
+                <div class="dropzone__preview hidden" id="dropPreview">
+                  <img id="photoPreview" alt="Aperçu de votre photo" />
+                  <div class="dropzone__info">
+                    <b id="photoName">photo.jpg</b>
+                    <small id="photoSize"></small>
+                    <div class="progress progress--sm"><div class="progress__bar" id="uploadBar"></div></div>
+                    <small id="uploadStatus">Préparation…</small>
+                    <div class="dropzone__btns">
+                      <button type="button" class="btn btn--light btn--sm" id="changePhoto"><svg class="ico"><use href="#i-refresh"/></svg> Changer</button>
+                      <button type="button" class="btn btn--danger btn--sm" id="removePhoto"><svg class="ico"><use href="#i-trash"/></svg> Retirer</button>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </fieldset>
+
+            <!-- ÉTAPE 3 -->
+            <fieldset class="panel" data-panel="3">
+              <legend class="panel__title"><svg class="ico ico--title"><use href="#i-bus"/></svg> <span data-i18n="p3_title">Comment venez-vous ?</span></legend>
+              <div class="choice-row">
+                <label class="choice">
+                  <input type="radio" name="transport" value="bus" checked />
+                  <span class="choice__box"><b><svg class="ico"><use href="#i-bus"/></svg> <span data-i18n="tr_bus">Bus gratuit</span></b><small data-i18n="tr_bus_sub">Aller-retour depuis ma localité</small></span>
+                </label>
+                <label class="choice">
+                  <input type="radio" name="transport" value="self" />
+                  <span class="choice__box"><b><svg class="ico"><use href="#i-car"/></svg> <span data-i18n="tr_self">Par mes propres moyens</span></b><small data-i18n="tr_self_sub">Voiture, taxi, TER…</small></span>
+                </label>
+              </div>
+
+              <div id="busPicker">
+                <div class="field field--search">
+                  <input type="search" id="busSearch" placeholder="Rechercher votre localité (ex : Thiès, Yoff…)" aria-label="Rechercher une localité" />
+                </div>
+                <div class="bus-grid" id="busGrid" role="radiogroup" aria-label="Choix de la ligne de bus"></div>
+                <p class="empty hidden" id="busEmpty">Aucune localité trouvée. Contactez l'organisation ou choisissez « Par mes propres moyens ».</p>
+                <div class="bus-selected hidden" id="busSelected"></div>
+              </div>
+              <div class="info-box hidden" id="selfInfo">
+                <svg class="ico"><use href="#i-pin"/></svg> <b>Dakar Arena</b>, Diamniadio – accessible par l'autoroute à péage (sortie Diamniadio) et le TER (gare de Diamniadio).
+              </div>
+            </fieldset>
+
+            <!-- ÉTAPE 4 -->
+            <fieldset class="panel" data-panel="4">
+              <legend class="panel__title"><svg class="ico ico--title"><use href="#i-check"/></svg> <span data-i18n="p4_title">Vérifiez et personnalisez votre billet</span></legend>
+
+              <div class="recap" id="recap"></div>
+
+              <h4 class="sub" data-i18n="p4_opts">Que voulez-vous inclure sur votre billet ?</h4>
+              <div class="toggles">
+                <label class="toggle"><input type="checkbox" id="optPhoto" checked /><span class="toggle__ui"></span><span><b data-i18n="opt_photo">Ma photo</b><small data-i18n="opt_photo_s">Affichée sur le billet</small></span></label>
+                <label class="toggle"><input type="checkbox" id="optBus" checked /><span class="toggle__ui"></span><span><b data-i18n="opt_bus">Infos du bus</b><small data-i18n="opt_bus_s">Ligne, responsable et contact</small></span></label>
+                <label class="toggle"><input type="checkbox" id="optPhone" /><span class="toggle__ui"></span><span><b data-i18n="opt_phone">Mon numéro</b><small data-i18n="opt_phone_s">Masqué par défaut (77 ••• •• 67)</small></span></label>
+                <label class="toggle"><input type="checkbox" id="optReminder" checked /><span class="toggle__ui"></span><span><b data-i18n="opt_rem">Rappel la veille</b><small data-i18n="opt_rem_s">Un rappel par SMS / WhatsApp</small></span></label>
+              </div>
+
+              <label class="consent">
+                <input type="checkbox" id="consent" />
+                <span data-i18n="consent_txt">J'accepte que mes informations soient utilisées uniquement pour l'organisation du concours.</span>
+              </label>
+            </fieldset>
+
+            <!-- Navigation -->
+            <div class="wizard__nav">
+              <button type="button" class="btn btn--light" id="prevBtn" disabled data-i18n="btn_prev">← Retour</button>
+              <button type="button" class="btn btn--link hidden" id="skipBtn">Continuer sans photo →</button>
+              <button type="button" class="btn btn--gold" id="nextBtn">Continuer →</button>
+            </div>
+          </form>
+
+          <!-- Génération -->
+          <div class="generating hidden" id="generating">
+            <div class="spinner"></div>
+            <h3>Création de votre billet…</h3>
+            <div class="progress progress--lg"><div class="progress__bar progress__bar--striped" id="genBar"></div></div>
+            <ul class="gen-steps" id="genSteps">
+              <li>Vérification de vos informations</li>
+              <li>Réservation de votre place</li>
+              <li>Génération du code et du QR</li>
+              <li>Mise en page de votre billet</li>
+            </ul>
+          </div>
+
+          <!-- Succès -->
+          <div class="success hidden" id="success">
+            <div class="success__head">
+              <div class="success__check"><svg class="ico ico--xl"><use href="#i-check"/></svg></div>
+              <h3>Barakallahu fik, <span id="successName"></span> !</h3>
+              <p>Votre place est réservée. Présentez ce billet à l'entrée de Dakar Arena.</p>
+            </div>
+            <div class="ticket-wrap"><img id="ticketImg" alt="Votre billet" /></div>
+            <div class="success__actions">
+              <button type="button" class="btn btn--gold" id="downloadBtn"><svg class="ico"><use href="#i-download"/></svg> Télécharger le billet</button>
+              <a class="btn btn--whatsapp" id="whatsappBtn" target="_blank" rel="noopener"><svg class="ico"><use href="#i-whatsapp"/></svg> WhatsApp</a>
+              <button type="button" class="btn btn--light" id="newBtn">+ Inscrire une autre personne</button>
+            </div>
+            <div class="ticket-share" id="ticketShare">
+              <span>Partager aussi sur :</span>
+              <div class="share-bar">
+                <button type="button" class="share-btn share-btn--fb" data-ticket-share="fb" title="Partager sur Facebook" aria-label="Partager sur Facebook"><svg class="ico"><use href="#i-facebook"/></svg></button>
+                <button type="button" class="share-btn share-btn--x" data-ticket-share="x" title="Partager sur X" aria-label="Partager sur X"><svg class="ico"><use href="#i-x"/></svg></button>
+                <button type="button" class="share-btn share-btn--tg" data-ticket-share="tg" title="Partager sur Telegram" aria-label="Partager sur Telegram"><svg class="ico"><use href="#i-telegram"/></svg></button>
+                <button type="button" class="share-btn" data-ticket-share="native" title="Autres applications" aria-label="Autres applications"><svg class="ico"><use href="#i-share"/></svg></button>
+                <button type="button" class="share-btn" data-ticket-share="copy" title="Copier l'invitation" aria-label="Copier l'invitation"><svg class="ico"><use href="#i-copy"/></svg></button>
+              </div>
+            </div>
+
+            <!-- Feedback utilisateur -->
+            <div class="feedback" id="feedback">
+              <h4>Comment s'est passée votre réservation ?</h4>
+              <div class="feedback__ratings" role="radiogroup" aria-label="Note">
+                <button type="button" data-rate="1">Difficile</button>
+                <button type="button" data-rate="2">Moyen</button>
+                <button type="button" data-rate="3">Bien</button>
+                <button type="button" data-rate="4">Très facile</button>
+                <button type="button" data-rate="5">Excellent</button>
+              </div>
+              <div class="feedback__more hidden" id="feedbackMore">
+                <textarea id="feedbackText" rows="2" maxlength="300" placeholder="Une suggestion pour améliorer ? (optionnel)"></textarea>
+                <button type="button" class="btn btn--gold btn--sm" id="feedbackSend">Envoyer mon avis</button>
+              </div>
+              <p class="feedback__thanks hidden" id="feedbackThanks">Merci pour votre avis !</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======= EXPÉRIENCE 3D AUDIO-VISUELLE : COMMENT ÇA MARCHE ======= -->
+    <section class="section section--light" id="comment">
+      <div class="container">
+        <div class="section__head reveal">
+          <span class="eyebrow" data-i18n="g3d_eyebrow">Guide visuel &amp; audio</span>
+          <h2 data-i18n="g3d_title">Votre billet en 4 gestes simples</h2>
+          <p data-i18n="g3d_sub">Touchez une étape ou écoutez l'explication en <b>Wolof</b> pour voir votre billet se construire en 3D.</p>
+          <button type="button" class="btn btn--light btn--sm listen-all" id="listenAllBtn">
+            <svg class="ico"><use href="#i-volume"/></svg>
+            <span id="listenAllLabel">Déglul ci Wolof (Écouter)</span>
+            <span class="eq" aria-hidden="true"><i></i><i></i><i></i></span>
+          </button>
+        </div>
+
+        <div class="showcase3d reveal" id="showcase3d">
+          <!-- Gauche : 4 déclencheurs visuels + audio -->
+          <div class="showcase3d__steps" role="tablist" aria-label="Étapes du billet">
+            <button type="button" class="s3d-step is-active" data-s3d="1" role="tab" aria-selected="true">
+              <span class="s3d-step__num">1</span>
+              <span class="s3d-step__ico"><svg class="ico"><use href="#i-user"/></svg></span>
+              <span class="s3d-step__body">
+                <b>Nom &amp; Téléphone</b>
+                <small>Votre identité sur le billet</small>
+              </span>
+              <span class="s3d-step__audio" data-speak="1" title="Écouter cette étape"><svg class="ico"><use href="#i-volume"/></svg></span>
+            </button>
+
+            <button type="button" class="s3d-step" data-s3d="2" role="tab" aria-selected="false">
+              <span class="s3d-step__num">2</span>
+              <span class="s3d-step__ico"><svg class="ico"><use href="#i-camera"/></svg></span>
+              <span class="s3d-step__body">
+                <b>Votre photo (au choix)</b>
+                <small>Selfie ou galerie, en 1 clic</small>
+              </span>
+              <span class="s3d-step__audio" data-speak="2" title="Écouter cette étape"><svg class="ico"><use href="#i-volume"/></svg></span>
+            </button>
+
+            <button type="button" class="s3d-step" data-s3d="3" role="tab" aria-selected="false">
+              <span class="s3d-step__num">3</span>
+              <span class="s3d-step__ico"><svg class="ico"><use href="#i-bus"/></svg></span>
+              <span class="s3d-step__body">
+                <b>Bus gratuit aller-retour</b>
+                <small>15 localités vers Dakar Arena</small>
+              </span>
+              <span class="s3d-step__audio" data-speak="3" title="Écouter cette étape"><svg class="ico"><use href="#i-volume"/></svg></span>
+            </button>
+
+            <button type="button" class="s3d-step" data-s3d="4" role="tab" aria-selected="false">
+              <span class="s3d-step__num">4</span>
+              <span class="s3d-step__ico"><svg class="ico"><use href="#i-qr"/></svg></span>
+              <span class="s3d-step__body">
+                <b>QR Code prêt à scanner</b>
+                <small>Téléchargement &amp; partage WhatsApp</small>
+              </span>
+              <span class="s3d-step__audio" data-speak="4" title="Écouter cette étape"><svg class="ico"><use href="#i-volume"/></svg></span>
+            </button>
+          </div>
+
+          <!-- Droite : Maquette 3D du billet qui réagit -->
+          <div class="showcase3d__stage" id="stage3d">
+            <div class="ticket3d" id="ticket3d" data-active="1">
+              <div class="ticket3d__shine"></div>
+              <div class="ticket3d__top">
+                <span class="ticket3d__badge">NAFAR AL QUR'AAN · 2026</span>
+                <span class="ticket3d__edition">4ème éd.</span>
+              </div>
+
+              <div class="ticket3d__zone ticket3d__photo" data-zone="2">
+                <div class="ticket3d__avatar">
+                  <svg class="ico"><use href="#i-user"/></svg>
+                </div>
+                <span class="ticket3d__tag">Photo</span>
+              </div>
+
+              <div class="ticket3d__zone ticket3d__identity" data-zone="1">
+                <b id="demoName">Fatou Diop</b>
+                <small>+221 77 123 45 67</small>
+              </div>
+
+              <div class="ticket3d__zone ticket3d__bus" data-zone="3">
+                <svg class="ico"><use href="#i-bus"/></svg>
+                <div>
+                  <b>Bus gratuit · Thiès</b>
+                  <small>Aller-retour · Dakar Arena</small>
+                </div>
+              </div>
+
+              <div class="ticket3d__perf"></div>
+
+              <div class="ticket3d__zone ticket3d__qr" data-zone="4">
+                <div class="ticket3d__qrbox"><svg class="ico"><use href="#i-qr"/></svg></div>
+                <div>
+                  <small>CODE D'ACCÈS</small>
+                  <b>NAF26-8K4-M2P</b>
+                </div>
+              </div>
+            </div>
+            <p class="showcase3d__caption" id="caption3d">1 · Bindal sa tur, sa sant ak sa nimero telefon (Nom &amp; Téléphone).</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======= PRIX ======= -->
+    <section class="section section--light" id="prix">
+      <div class="container">
+        <div class="section__head reveal">
+          <span class="eyebrow" data-i18n="prizes_eyebrow">Récompenses</span>
+          <h2 data-i18n="prizes_title">Les prix gagnants</h2>
+          <p data-i18n="prizes_sub">Plus de 15 millions de FCFA de récompenses pour honorer les meilleurs récitants.</p>
+        </div>
+        <div class="podium">
+          <div class="prize prize--2 reveal"><div class="prize__rank">2<sup>ème</sup></div><b>5.000.000 F</b><small>« Deuxième marche, première fierté. »</small></div>
+          <div class="prize prize--1 reveal"><div class="prize__crown"><svg class="ico ico--xl"><use href="#i-award"/></svg></div><div class="prize__rank">1<sup>er</sup></div><b>7.000.000 F</b><small>« La plus haute marche. »</small></div>
+          <div class="prize prize--3 reveal"><div class="prize__rank">3<sup>ème</sup></div><b>3.000.000 F</b><small>« Ta voix t'a porté sur le podium. »</small></div>
+        </div>
+        <div class="prize-all reveal"><svg class="ico"><use href="#i-award"/></svg> <b>500.000 F</b> pour chaque participant</div>
+      </div>
+    </section>
+
+    <!-- ======= CANDIDATS (CLIC = PROFIL COMPLET) ======= -->
+    <section class="section" id="candidats">
+      <div class="container">
+        <div class="section__head reveal">
+          <span class="eyebrow" data-i18n="cand_eyebrow">Finale 2026</span>
+          <h2 data-i18n="cand_title">Les 12 candidats</h2>
+          <p data-i18n="cand_sub">Cliquez sur un candidat pour découvrir sa localité, son parcours et son historique.</p>
+        </div>
+        <div class="candidates" id="candidates"></div>
+      </div>
+    </section>
+
+    <!-- ======= BUS ======= -->
+    <section class="section section--light" id="bus">
+      <div class="container">
+        <div class="section__head reveal">
+          <span class="eyebrow" data-i18n="bus_eyebrow">Transport gratuit</span>
+          <h2 data-i18n="bus_title">Bus aller-retour gratuits</h2>
+          <p data-i18n="bus_sub">15 lignes vers le Stade Dakar Arena de Diamniadio. Contactez le responsable de votre localité ou réservez directement votre place.</p>
+        </div>
+        <div class="bus-table" id="busTable"></div>
+      </div>
+    </section>
+
+    <!-- ======= AFFICHES OFFICIELLES + PARTAGE SOCIAL ======= -->
+    <section class="section" id="affiches">
+      <div class="container">
+        <div class="section__head reveal">
+          <span class="eyebrow" data-i18n="post_eyebrow">Galerie &amp; Partage</span>
+          <h2 data-i18n="post_title">Les affiches officielles</h2>
+          <p data-i18n="post_sub">Téléchargez ou partagez directement les affiches officielles sur vos réseaux sociaux.</p>
+        </div>
+        <div class="gallery" id="gallery"></div>
+      </div>
+    </section>
+
+    <!-- ======= CTA FINAL ======= -->
+    <section class="cta-final">
+      <div class="container">
+        <h2 data-i18n="cta_title">Ne manquez pas ce grand rendez-vous du Saint Coran</h2>
+        <p data-i18n="cta_sub">13 décembre 2026 · Dakar Arena, Diamniadio</p>
+        <a href="#inscription" class="btn btn--gold btn--lg"><svg class="ico"><use href="#i-ticket"/></svg> <span data-i18n="cta_btn">Je réserve maintenant</span></a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <div>
+        <b>Concours National Nafar Al Qur'aan</b>
+        <p data-i18n="footer_ed">4ème édition · Organisé par Al Badri</p>
+      </div>
+      <p class="footer__small">© 2026 · <span data-i18n="footer_wish">Bonne chance à tous ! Bon voyage en bus !</span> · <a href="admin.html" class="footer__admin" data-i18n="footer_admin">Espace Organisateur</a></p>
+    </div>
+  </footer>
+
+  <!-- Bouton flottant mobile -->
+  <a href="#inscription" class="fab" id="fab"><svg class="ico"><use href="#i-ticket"/></svg> <span data-i18n="reserve_short">Réserver</span></a>
+
+  <!-- Lightbox (avec barre de partage social) -->
+  <div class="lightbox hidden" id="lightbox" role="dialog" aria-modal="true">
+    <button class="lightbox__close" id="lightboxClose" aria-label="Fermer" type="button">✕</button>
+    <div class="lightbox__inner">
+      <img id="lightboxImg" alt="" />
+      <p class="lightbox__title hidden" id="lightboxTitle"></p>
+      <div class="lightbox__actions" id="lightboxActions"></div>
+    </div>
+  </div>
+
+  <!-- Modal : Détails du Candidat -->
+  <div class="modal hidden" id="candidateModal" role="dialog" aria-modal="true" aria-labelledby="candModalName">
+    <div class="modal__card modal__card--profile">
+      <button class="modal__close" data-close type="button" aria-label="Fermer">✕</button>
+      <div class="cand-modal" id="candModalBody"></div>
+    </div>
+  </div>
+
+  <!-- Modal : retrouver son billet -->
+  <div class="modal hidden" id="ticketModal" role="dialog" aria-modal="true" aria-labelledby="ticketModalTitle">
+    <div class="modal__card">
+      <button class="modal__close" data-close type="button" aria-label="Fermer">✕</button>
+      <h3 id="ticketModalTitle"><svg class="ico"><use href="#i-ticket"/></svg> Mes billets</h3>
+      <div id="ticketList"></div>
+    </div>
+  </div>
+
+  <!-- Notifications -->
+  <div class="toasts" id="toasts" aria-live="polite"></div>
+
+  <canvas id="ticketCanvas" hidden></canvas>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/qrcode-generator/1.4.4/qrcode.min.js" defer></script>
+  <script src="js/data.js?v=12" defer></script>
+  <script src="js/app.js?v=12" defer></script>
+</body>
+</html>
